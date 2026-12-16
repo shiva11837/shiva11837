@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**shiva11837/shiva11837** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Siva Prasad Yadav! 👋
 
-Here are some ideas to get you started:
+### Java Full Stack Developer | BTech CSE Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 BTech Computer Science Engineering Graduate
+- 💻 Currently learning Java Full Stack Development
+- 🌱 Practicing Data Structures and Algorithms
+- 🔭 Interested in Software Development and Problem Solving
+- 🎯 Looking for Software Developer opportunities
+
+### 🛠️ Technical Skills
+
+- **Programming:** Java.
+- **Frontend:** HTML, CSS, JavaScript.
+- **Backend:** Java, JDBC(learning).
+- **Database:** SQL
+- **Tools:** Git, GitHub, Eclipse, VS Code
+
+### 🚀 My Projects
+
+- Diabetes Disease Prediction
+- House Price Prediction
+
+### 📚 Currently Learning
+
+- Java Programming
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- HTML, CSS and JavaScript
+
+### 🔗 Connect With Me
+
+- LinkedIn: [My LinkedIn](https://linkedin.com/in/shivayadav98)
+- GitHub: [My GitHub](https://github.com/shiva11837)
+
+---
+⭐ Thanks for visiting my profile!
